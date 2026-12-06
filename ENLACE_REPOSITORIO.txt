@@ -1,0 +1,3 @@
+URL del repositorio remoto: PENDIENTE
+
+El proyecto está inicializado con Git local. Para completar este dato, crea un repositorio remoto vacío (por ejemplo, en GitHub), agrega su URL como remoto `origin`, publica la rama `main` y reemplaza esta línea por la URL pública o compartible del repositorio.
